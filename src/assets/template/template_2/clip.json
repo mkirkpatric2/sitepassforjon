@@ -1,0 +1,182 @@
+{
+  "name": "snack_quest",
+  "startIndex": 0,
+  "lines": [
+    {
+      "speaker": "",
+      "text": "You find yourself at a crossroads in the enchanted forest.",
+      "next": 1,
+      "background": {
+        "image": "bg3.png",
+        "transition": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "speaker": "",
+      "text": "Two creatures await your decision...",
+      "next": null,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "show",
+          "x": 0.25,
+          "y": 0.3,
+          "transition": "fade",
+          "duration": 0.5
+        },
+        {
+          "id": "corndog",
+          "action": "show",
+          "x": 0.75,
+          "y": 0.35,
+          "transition": "fade",
+          "duration": 0.5
+        }
+      ],
+      "choices": ["Approach the Bat", "Approach the Corndog"],
+      "choiceTargets": [2, 5]
+    },
+    {
+      "speaker": "Bat",
+      "text": "Ah, a visitor! I am the Keeper of Night Snacks.",
+      "next": 3,
+      "actors": [
+        {
+          "id": "corndog",
+          "action": "hide",
+          "x": 0.75,
+          "y": 0.35,
+          "transition": "fade",
+          "duration": 0.4
+        },
+        {
+          "id": "bat",
+          "action": "move",
+          "x": 0.5,
+          "y": 0.25,
+          "transition": "slide",
+          "duration": 0.3
+        }
+      ],
+      "background": {
+        "image": "bg1.png",
+        "transition": "fade",
+        "duration": 0.4
+      }
+    },
+    {
+      "speaker": "Bat",
+      "text": "I offer you the legendary Midnight Munchie. Do you accept?",
+      "next": null,
+      "choices": ["Accept the gift", "Politely decline"],
+      "choiceTargets": [4, 8]
+    },
+    {
+      "speaker": "Bat",
+      "text": "Excellent choice! The Midnight Munchie is yours!",
+      "next": 9,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "move",
+          "x": 0.45,
+          "y": 0.2,
+          "transition": "slide",
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "speaker": "Corndog",
+      "text": "Welcome, friend! I am the Golden Corndog of Destiny!",
+      "next": 6,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "hide",
+          "x": 0.25,
+          "y": 0.3,
+          "transition": "fade",
+          "duration": 0.4
+        },
+        {
+          "id": "corndog",
+          "action": "move",
+          "x": 0.5,
+          "y": 0.3,
+          "transition": "slide",
+          "duration": 0.3
+        }
+      ],
+      "background": {
+        "image": "bg2.png",
+        "transition": "fade",
+        "duration": 0.4
+      }
+    },
+    {
+      "speaker": "Corndog",
+      "text": "I can share my snack wisdom with you. What say you?",
+      "next": null,
+      "choices": ["Learn the snack ways", "Seek your own path"],
+      "choiceTargets": [7, 8]
+    },
+    {
+      "speaker": "Corndog",
+      "text": "Then listen well! The secret is... always carry extra mustard!",
+      "next": 9
+    },
+    {
+      "speaker": "",
+      "text": "You decide to forge your own destiny, free of snack allegiances.",
+      "next": 9,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "hide",
+          "x": 0.5,
+          "y": 0.25,
+          "transition": "fade",
+          "duration": 0.3
+        },
+        {
+          "id": "corndog",
+          "action": "hide",
+          "x": 0.5,
+          "y": 0.3,
+          "transition": "fade",
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "speaker": "",
+      "text": "And so your adventure in the enchanted forest comes to an end... for now.",
+      "next": -1,
+      "background": {
+        "image": "bg3.png",
+        "transition": "fade",
+        "duration": 0.8
+      },
+      "actors": [
+        {
+          "id": "bat",
+          "action": "hide",
+          "x": 0.5,
+          "y": 0.25,
+          "transition": "fade",
+          "duration": 0.5
+        },
+        {
+          "id": "corndog",
+          "action": "hide",
+          "x": 0.5,
+          "y": 0.3,
+          "transition": "fade",
+          "duration": 0.5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "linear_encounter",
+  "startIndex": 0,
+  "lines": [
+    {
+      "speaker": "",
+      "text": "A mysterious cave entrance looms before you...",
+      "next": 1,
+      "background": {
+        "image": "bg1.png",
+        "transition": "fade",
+        "duration": 0.8
+      }
+    },
+    {
+      "speaker": "",
+      "text": "Something stirs in the darkness.",
+      "next": 2,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "show",
+          "x": 0.7,
+          "y": 0.3,
+          "transition": "fade",
+          "duration": 0.5
+        }
+      ]
+    },
+    {
+      "speaker": "Bat",
+      "text": "Screech! Who dares enter my domain?",
+      "next": 3,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "move",
+          "x": 0.5,
+          "y": 0.25,
+          "transition": "slide",
+          "duration": 0.4
+        }
+      ]
+    },
+    {
+      "speaker": "",
+      "text": "Before you can respond, another creature appears!",
+      "next": 4,
+      "actors": [
+        {
+          "id": "corndog",
+          "action": "show",
+          "x": 0.2,
+          "y": 0.35,
+          "transition": "fade",
+          "duration": 0.6
+        }
+      ]
+    },
+    {
+      "speaker": "Corndog",
+      "text": "Fear not, traveler! I am Corndog, guardian of snacks.",
+      "next": 5
+    },
+    {
+      "speaker": "Bat",
+      "text": "Corndog?! My ancient nemesis!",
+      "next": 6,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "move",
+          "x": 0.65,
+          "y": 0.2,
+          "transition": "slide",
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "speaker": "Corndog",
+      "text": "We meet again, winged one. This cave belongs to no one!",
+      "next": 7,
+      "actors": [
+        {
+          "id": "corndog",
+          "action": "move",
+          "x": 0.35,
+          "y": 0.3,
+          "transition": "slide",
+          "duration": 0.3
+        }
+      ]
+    },
+    {
+      "speaker": "",
+      "text": "The two creatures face off, tension filling the air...",
+      "next": 8,
+      "background": {
+        "image": "bg2.png",
+        "transition": "fade",
+        "duration": 0.5
+      }
+    },
+    {
+      "speaker": "",
+      "text": "To be continued...",
+      "next": -1,
+      "actors": [
+        {
+          "id": "bat",
+          "action": "hide",
+          "x": 0.65,
+          "y": 0.2,
+          "transition": "fade",
+          "duration": 0.8
+        },
+        {
+          "id": "corndog",
+          "action": "hide",
+          "x": 0.35,
+          "y": 0.3,
+          "transition": "fade",
+          "duration": 0.8
+        }
+      ]
+    }
+  ]
+}

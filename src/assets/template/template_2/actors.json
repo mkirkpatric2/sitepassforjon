@@ -1,0 +1,12 @@
+{
+  "actors": {
+    "bat": {
+      "texture": "1bat.png",
+      "scale": 1.0
+    },
+    "corndog": {
+      "texture": "1corndog.png",
+      "scale": 0.75
+    }
+  }
+}
